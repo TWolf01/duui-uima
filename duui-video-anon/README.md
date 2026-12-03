@@ -48,7 +48,7 @@ From the `duui-video-anon` directory:
 
 ```bash
 docker build -t duui-video-anon -f src/main/docker/Dockerfile .
-docker run --rm -p 9715:9715 \
+docker run --rm -p 9714:9714 \
   -e DUUI_FACE_ANON_URL=http://anduin.hucompute.org:42927 \
   -e DUUI_SPEAKER_ANON_URL=http://anduin.hucompute.org:38455 \
   duui-video-anon
@@ -83,7 +83,7 @@ The [Java integration test](src/test/java/org/texttechnologylab/duui/videoanon/V
 contains a complete example:
 
 ```java
-composer.add(new DUUIRemoteDriver.Component("http://anduin.hucompute.org:9715")
+composer.add(new DUUIRemoteDriver.Component("http://anduin.hucompute.org:9714")
     .withParameter("anon_type", "redact")
     .withParameter("redact_type", "black")
     .withParameter("language", "en")

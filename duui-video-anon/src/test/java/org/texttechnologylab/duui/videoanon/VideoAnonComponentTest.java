@@ -51,7 +51,7 @@ class VideoAnonComponentTest {
         composer.addDriver(new DUUIRemoteDriver());
         composer.add(new DUUIRemoteDriver.Component(
                     setting("duui.video.url", "DUUI_VIDEO_ANON_URL",
-                            "http://anduin.hucompute.org:9715"))
+                            "http://anduin.hucompute.org:9714"))
                 .withName("video-anonymization")
                 .withParameter("anon_type", "redact")
                 .withParameter("redact_type", "black")
